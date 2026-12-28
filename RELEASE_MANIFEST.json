@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "vp_predrnnv2_model.pth",
+      "run": "vp_predrnnv2",
+      "sha256": "830fbce804192287fa2a5e5f67b71a18fd80a2290e208175f864a690d7fa3208",
+      "mb": 17.7
+    }
+  ]
+}

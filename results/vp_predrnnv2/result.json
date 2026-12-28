@@ -1,0 +1,39 @@
+{
+  "model": "vp_predrnnv2",
+  "group": "VPRED",
+  "stage": "S-train",
+  "metric": "skill_vs_copy_last",
+  "value": 0.6859452242308581,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 1e-06
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-28 15:10:31",
+  "extra": {
+    "params": 4410384,
+    "data": "Moving-FL36 64x64, observe 5 predict 5",
+    "light_reimplementation": true,
+    "seed": 777,
+    "bs": 32,
+    "eval_mse_model": 0.01197570818476379,
+    "eval_mse_copy_last": 0.03813254600390792,
+    "eval_mse_per_step": [
+      0.00798,
+      0.01038,
+      0.01224,
+      0.0138,
+      0.01548
+    ],
+    "train_min": 25.0,
+    "peak_vram_gb": 1.22,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 2.5246021770632145,
+  "last10_loss": 1.104506863838004,
+  "steps": 7769,
+  "gpu_h": 0.417,
+  "end": "2026-12-28 15:35:33"
+}
